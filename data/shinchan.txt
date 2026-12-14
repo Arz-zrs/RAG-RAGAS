@@ -1,0 +1,1705 @@
+# Stardew Valley: Fish Guide
+
+
+
+## Overview
+
+Fish can be caught in oceans, lakes, rivers, and certain underground locations. Most fish are caught with a fishing pole, while others require Crab Pots. Some fish spawn only at specific times of the day, during certain seasons, or in particular weather conditions. 
+
+
+
+Upon catching a fish, its name and length are displayed, and records are tracked in the Collections menu. Fish are used as cooking ingredients and are required to restore the Fish Tank bundles in the Community Center.
+
+
+
+- **Trash & Recycling:** Fishing in areas with lower success rates yields higher amounts of trash, which can be converted into useful items using the Recycling Machine (unlocked at Fishing level 4).
+
+- **Magic Bait:** Allows all fish to be caught regardless of weather, time, or season.
+
+
+
+---
+
+
+
+## Fishing Mini-Game Mechanics
+
+When a fish is hooked, a mini-game begins where a fish icon moves vertically inside a bar. The player controls a green bar (ascending when holding the action button, descending when released). The green bar bounces off the bottom boundary unless a Lead Bobber is equipped.
+
+
+
+- **Catch Meter:** Fills when the fish is inside the green bar and drains when outside. Filling it catches the fish; emptying it allows the fish to escape. With Challenge Bait, the fish escapes if it leaves the green bar three times.
+
+- **Perfect Catch:** Achieved by keeping the fish inside the green bar for the entire duration (or only leaving it to catch a treasure chest while using a Treasure Hunter tackle). A Perfect Catch upgrades silver-quality fish to gold and gold-quality fish to iridium, and multiplies fishing XP by 2.4.
+
+- **Fish Identification:** Hooked fish are not identified during the mini-game unless using a Sonar Bobber tackle, or if it is a Legendary Fish (which wears an orange crown). Otherwise, players deduce the fish via movement behavior, season, time, weather, and location.
+
+- **Catch Notifications:** Catching a new record size displays "New record!"; catching a species for the first time displays "First Catch!"; catching a legendary fish displays "You've caught one of the legendary fish."
+
+
+
+### Tutorial Catch
+
+The first time a player hooks a fish, a tutorial triggers. The catch meter will not decrease during the tutorial (unless using Challenge Bait), making it impossible to lose the fish unless canceled. Only the following fish can be hooked during the tutorial: Pufferfish, Anchovy, Tuna, Sardine, Bream, Largemouth Bass, Smallmouth Bass, Rainbow Trout, Salmon, Walleye, Perch, Carp, Catfish, Pike, Sunfish, Red Mullet, Herring, Eel, Octopus, Red Snapper, and Squid. Hooking anything else defaults to a Sunfish.
+
+
+
+### Fish Behaviors
+
+There are 5 movement patterns in the mini-game:
+
+- **Mixed:** Basic movement pattern.
+
+- **Smooth:** Steady movement pattern.
+
+- **Sinker:** Faster downward acceleration.
+
+- **Floater:** Faster upward acceleration.
+
+- **Dart:** Moves erratically up and down with a [2 x difficulty]% higher amplitude in both directions.
+
+
+
+---
+
+
+
+## Fishing Pole Fish
+
+*Note: Base Prices listed are for normal quality. Fisher Profession increases sell price by +25%; Angler Profession increases sell price by +50%.*
+
+
+
+### Pufferfish
+
+- **Base Price:** 200g (Fisher: 250g | Angler: 300g)
+
+- **Location:** Ocean, Ginger Island Oceans
+
+- **Time:** 12pm – 4pm
+
+- **Season:** Summer (All Seasons on Ginger Island)
+
+- **Weather:** Sun
+
+- **Size:** 1–37 inches
+
+- **Difficulty & Behavior:** 80 Floater
+
+- **Base XP:** 29
+
+- **Used In:** Specialty Fish Bundle, Abigail (Loved Gift), "Aquatic Research" Quest
+
+
+
+### Anchovy
+
+- **Base Price:** 30g (Fisher: 37g | Angler: 45g)
+
+- **Location:** Ocean
+
+- **Time:** Anytime
+
+- **Season:** Spring, Fall
+
+- **Weather:** Any
+
+- **Size:** 1–17 inches
+
+- **Difficulty & Behavior:** 30 Dart
+
+- **Base XP:** 13
+
+- **Used In:** None
+
+
+
+### Tuna
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Ocean, Ginger Island Oceans
+
+- **Time:** 6am – 7pm
+
+- **Season:** Summer, Winter (All Seasons on Ginger Island)
+
+- **Weather:** Any
+
+- **Size:** 12–61 inches
+
+- **Difficulty & Behavior:** 70 Smooth
+
+- **Base XP:** 26
+
+- **Used In:** Ocean Fish Bundle, Quality Fish Bundle, Fish Taco
+
+
+
+### Sardine
+
+- **Base Price:** 40g (Fisher: 50g | Angler: 60g)
+
+- **Location:** Ocean
+
+- **Time:** 6am – 7pm
+
+- **Season:** Spring, Fall, Winter
+
+- **Weather:** Any
+
+- **Size:** 1–13 inches
+
+- **Difficulty & Behavior:** 30 Dart
+
+- **Base XP:** 13
+
+- **Used In:** Ocean Fish Bundle, Dish O' The Sea
+
+
+
+### Bream
+
+- **Base Price:** 45g (Fisher: 56g | Angler: 67g)
+
+- **Location:** Town River, Forest River
+
+- **Time:** 6pm – 2am
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 12–31 inches
+
+- **Difficulty & Behavior:** 35 Smooth
+
+- **Base XP:** 14
+
+- **Used In:** Night Fish Bundle, Baked Fish
+
+
+
+### Largemouth Bass
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Mountain Lake
+
+- **Time:** 6am – 7pm
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 11–31 inches
+
+- **Difficulty & Behavior:** 50 Mixed
+
+- **Base XP:** 19
+
+- **Used In:** Lake Fish Bundle, Quality Fish Bundle, Crispy Bass, "Fish Casserole" Quest
+
+
+
+### Smallmouth Bass
+
+- **Base Price:** 50g (Fisher: 62g | Angler: 75g)
+
+- **Location:** Town River, Forest Pond
+
+- **Time:** Anytime
+
+- **Season:** Spring, Fall
+
+- **Weather:** Any
+
+- **Size:** 12–25 inches
+
+- **Difficulty & Behavior:** 28 Mixed
+
+- **Base XP:** 12
+
+- **Used In:** None
+
+
+
+### Rainbow Trout
+
+- **Base Price:** 65g (Fisher: 81g | Angler: 97g)
+
+- **Location:** Town River, Forest River, Mountain Lake
+
+- **Time:** 6am – 7pm
+
+- **Season:** Summer
+
+- **Weather:** Sun
+
+- **Size:** 10–26 inches
+
+- **Difficulty & Behavior:** 45 Mixed
+
+- **Base XP:** 18
+
+- **Used In:** Trout Soup
+
+
+
+### Salmon
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Town River, Forest River, Forest Waterfalls
+
+- **Time:** 6am – 7pm
+
+- **Season:** Fall
+
+- **Weather:** Any
+
+- **Size:** 24–66 inches
+
+- **Difficulty & Behavior:** 50 Mixed
+
+- **Base XP:** 19
+
+- **Used In:** Salmon Dinner
+
+
+
+### Walleye
+
+- **Base Price:** 105g (Fisher: 131g | Angler: 157g)
+
+- **Location:** Town River, Forest River, Forest Pond, Mountain Lake
+
+- **Time:** 12pm – 2am
+
+- **Season:** Fall (Winter with Rain Totem)
+
+- **Weather:** Rain
+
+- **Size:** 10–41 inches
+
+- **Difficulty & Behavior:** 45 Smooth
+
+- **Base XP:** 18
+
+- **Used In:** Night Fish Bundle, Quality Fish Bundle
+
+
+
+### Perch
+
+- **Base Price:** 55g (Fisher: 68g | Angler: 82g)
+
+- **Location:** Town River, Forest River, Forest Pond, Mountain Lake
+
+- **Time:** Anytime
+
+- **Season:** Winter
+
+- **Weather:** Any
+
+- **Size:** 10–25 inches
+
+- **Difficulty & Behavior:** 35 Dart
+
+- **Base XP:** 14
+
+- **Used In:** None
+
+
+
+### Carp
+
+- **Base Price:** 30g (Fisher: 37g | Angler: 45g)
+
+- **Location:** Mountain Lake, Secret Woods, Sewers, Mutant Bug Lair
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 15–51 inches
+
+- **Difficulty & Behavior:** 15 Mixed
+
+- **Base XP:** 8
+
+- **Used In:** Lake Fish Bundle, Carp Surprise
+
+
+
+### Catfish
+
+- **Base Price:** 200g (Fisher: 250g | Angler: 300g)
+
+- **Location:** Town River, Forest River, Secret Woods, Witch's Swamp
+
+- **Time:** 6am – 12am
+
+- **Season:** Spring, Fall (Spring & Summer in Secret Woods Pond; Winter with Rain Totem)
+
+- **Weather:** Rain
+
+- **Size:** 12–73 inches
+
+- **Difficulty & Behavior:** 75 Mixed
+
+- **Base XP:** 28
+
+- **Used In:** River Fish Bundle, Willy (Loved Gift)
+
+
+
+### Pike
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Town River, Forest River, Forest Pond
+
+- **Time:** Anytime
+
+- **Season:** Summer, Winter
+
+- **Weather:** Any
+
+- **Size:** 15–61 inches
+
+- **Difficulty & Behavior:** 60 Dart
+
+- **Base XP:** 23
+
+- **Used In:** None
+
+
+
+### Sunfish
+
+- **Base Price:** 30g (Fisher: 37g | Angler: 45g)
+
+- **Location:** Town River, Forest River
+
+- **Time:** 6am – 7pm
+
+- **Season:** Spring, Summer
+
+- **Weather:** Sun, Wind (Spring)
+
+- **Size:** 5–16 inches
+
+- **Difficulty & Behavior:** 30 Mixed
+
+- **Base XP:** 13
+
+- **Used In:** River Fish Bundle, Baked Fish
+
+
+
+### Red Mullet
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Ocean
+
+- **Time:** 6am – 7pm
+
+- **Season:** Summer, Winter
+
+- **Weather:** Any
+
+- **Size:** 8–23 inches
+
+- **Difficulty & Behavior:** 55 Smooth
+
+- **Base XP:** 21
+
+- **Used In:** None
+
+
+
+### Herring
+
+- **Base Price:** 30g (Fisher: 37g | Angler: 45g)
+
+- **Location:** Ocean
+
+- **Time:** Anytime
+
+- **Season:** Spring, Winter
+
+- **Weather:** Any
+
+- **Size:** 8–21 inches
+
+- **Difficulty & Behavior:** 25 Dart
+
+- **Base XP:** 11
+
+- **Used In:** None
+
+
+
+### Eel
+
+- **Base Price:** 85g (Fisher: 106g | Angler: 127g)
+
+- **Location:** Ocean
+
+- **Time:** 4pm – 2am
+
+- **Season:** Spring, Fall
+
+- **Weather:** Rain
+
+- **Size:** 12–81 inches
+
+- **Difficulty & Behavior:** 70 Smooth
+
+- **Base XP:** 26
+
+- **Used In:** Night Fish Bundle, Fried Eel, Spicy Eel
+
+
+
+### Octopus
+
+- **Base Price:** 150g (Fisher: 187g | Angler: 225g)
+
+- **Location:** Ocean, Ginger Island Oceans
+
+- **Time:** 6am – 1pm
+
+- **Season:** Summer (All Seasons on Ginger Island)
+
+- **Weather:** Any
+
+- **Size:** 12–49 inches
+
+- **Difficulty & Behavior:** 95 Sinker
+
+- **Base XP:** 34
+
+- **Used In:** Master Fishers Bundle, Willy (Loved Gift)
+
+
+
+### Red Snapper
+
+- **Base Price:** 50g (Fisher: 62g | Angler: 75g)
+
+- **Location:** Ocean
+
+- **Time:** 6am – 7pm
+
+- **Season:** Summer, Fall (Winter with Rain Totem)
+
+- **Weather:** Rain
+
+- **Size:** 8–26 inches
+
+- **Difficulty & Behavior:** 40 Mixed
+
+- **Base XP:** 16
+
+- **Used In:** Ocean Fish Bundle
+
+
+
+### Squid
+
+- **Base Price:** 80g (Fisher: 100g | Angler: 120g)
+
+- **Location:** Ocean
+
+- **Time:** 6pm – 2am
+
+- **Season:** Winter
+
+- **Weather:** Any
+
+- **Size:** 12–49 inches
+
+- **Difficulty & Behavior:** 75 Sinker
+
+- **Base XP:** 28
+
+- **Used In:** Fried Calamari, "Catch a Squid" Quest
+
+
+
+### Sea Cucumber
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Ocean
+
+- **Time:** 6am – 7pm
+
+- **Season:** Fall, Winter
+
+- **Weather:** Any
+
+- **Size:** 3–21 inches
+
+- **Difficulty & Behavior:** 40 Sinker
+
+- **Base XP:** 16
+
+- **Used In:** Lucky Lunch, Willy (Loved Gift)
+
+
+
+### Super Cucumber
+
+- **Base Price:** 250g (Fisher: 312g | Angler: 375g)
+
+- **Location:** Ocean, Ginger Island Oceans
+
+- **Time:** 6pm – 2am
+
+- **Season:** Summer, Fall (All Seasons on Ginger Island)
+
+- **Weather:** Any
+
+- **Size:** 12–37 inches
+
+- **Difficulty & Behavior:** 80 Sinker
+
+- **Base XP:** 29
+
+- **Used In:** Wizard (Loved Gift)
+
+
+
+### Ghostfish
+
+- **Base Price:** 45g (Fisher: 56g | Angler: 67g)
+
+- **Location:** Mines (Floors 20 & 60), Ghost Drops
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 10–36 inches
+
+- **Difficulty & Behavior:** 50 Mixed
+
+- **Base XP:** 19
+
+- **Used In:** Specialty Fish Bundle
+
+
+
+### Stonefish
+
+- **Base Price:** 300g (Fisher: 375g | Angler: 450g)
+
+- **Location:** Mines (Floor 20)
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 14–16 inches
+
+- **Difficulty & Behavior:** 65 Sinker
+
+- **Base XP:** 24
+
+- **Used In:** None
+
+
+
+### Ice Pip
+
+- **Base Price:** 500g (Fisher: 625g | Angler: 750g)
+
+- **Location:** Mines (Floor 60)
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 7–9 inches
+
+- **Difficulty & Behavior:** 85 Dart
+
+- **Base XP:** 31
+
+- **Used In:** None
+
+
+
+### Lava Eel
+
+- **Base Price:** 700g (Fisher: 875g | Angler: 1050g)
+
+- **Location:** Mines (Floor 100), Volcano Caldera
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 31–33 inches
+
+- **Difficulty & Behavior:** 90 Mixed
+
+- **Base XP:** 33
+
+- **Used In:** Master Fishers Bundle, Dwarf (Loved Gift)
+
+
+
+### Sandfish
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Desert
+
+- **Time:** 6am – 8pm
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 8–25 inches
+
+- **Difficulty & Behavior:** 65 Mixed
+
+- **Base XP:** 24
+
+- **Used In:** Specialty Fish Bundle, Penny (Loved Gift)
+
+
+
+### Scorpion Carp
+
+- **Base Price:** 150g (Fisher: 187g | Angler: 225g)
+
+- **Location:** Desert (Requires Fishing Level 4)
+
+- **Time:** 6am – 8pm
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 12–33 inches
+
+- **Difficulty & Behavior:** 90 Dart
+
+- **Base XP:** 33
+
+- **Used In:** Master Fishers Bundle
+
+
+
+### Flounder
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Ocean, Ginger Island Oceans
+
+- **Time:** 6am – 8pm
+
+- **Season:** Spring, Summer (All Seasons on Ginger Island)
+
+- **Weather:** Any
+
+- **Size:** 4–17 inches
+
+- **Difficulty & Behavior:** 50 Sinker
+
+- **Base XP:** 19
+
+- **Used In:** Seafoam Pudding
+
+
+
+### Midnight Carp
+
+- **Base Price:** 150g (Fisher: 187g | Angler: 225g)
+
+- **Location:** Forest Pond, Mountain Lake, Ginger Island Rivers
+
+- **Time:** 10pm – 2am
+
+- **Season:** Fall, Winter (All Seasons on Ginger Island)
+
+- **Weather:** Any
+
+- **Size:** 12–53 inches
+
+- **Difficulty & Behavior:** 55 Mixed
+
+- **Base XP:** 21
+
+- **Used In:** Seafoam Pudding
+
+
+
+### Sturgeon
+
+- **Base Price:** 200g (Fisher: 250g | Angler: 300g)
+
+- **Location:** Mountain Lake
+
+- **Time:** 6am – 7pm
+
+- **Season:** Summer, Winter
+
+- **Weather:** Any
+
+- **Size:** 12–61 inches
+
+- **Difficulty & Behavior:** 78 Mixed
+
+- **Base XP:** 29
+
+- **Used In:** Lake Fish Bundle, Willy (Loved Gift)
+
+
+
+### Tiger Trout
+
+- **Base Price:** 150g (Fisher: 187g | Angler: 225g)
+
+- **Location:** Town River, Forest River
+
+- **Time:** 6am – 7pm
+
+- **Season:** Fall, Winter
+
+- **Weather:** Any
+
+- **Size:** 10–21 inches
+
+- **Difficulty & Behavior:** 60 Dart
+
+- **Base XP:** 23
+
+- **Used In:** River Fish Bundle
+
+
+
+### Bullhead
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Mountain Lake
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 12–31 inches
+
+- **Difficulty & Behavior:** 46 Smooth
+
+- **Base XP:** 18
+
+- **Used In:** Lake Fish Bundle
+
+
+
+### Tilapia
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Ocean, Ginger Island Rivers
+
+- **Time:** 6am – 2pm
+
+- **Season:** Summer, Fall (All Seasons on Ginger Island)
+
+- **Weather:** Any
+
+- **Size:** 11–31 inches
+
+- **Difficulty & Behavior:** 50 Mixed
+
+- **Base XP:** 19
+
+- **Used In:** Ocean Fish Bundle
+
+
+
+### Chub
+
+- **Base Price:** 50g (Fisher: 62g | Angler: 75g)
+
+- **Location:** Forest River, Mountain Lake
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 12–25 inches
+
+- **Difficulty & Behavior:** 35 Dart
+
+- **Base XP:** 14
+
+- **Used In:** Field Research Bundle
+
+
+
+### Dorado
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Forest River
+
+- **Time:** 6am – 7pm
+
+- **Season:** Summer
+
+- **Weather:** Any
+
+- **Size:** 24–33 inches
+
+- **Difficulty & Behavior:** 78 Mixed
+
+- **Base XP:** 29
+
+- **Used In:** None
+
+
+
+### Albacore
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Ocean
+
+- **Time:** 6am – 11am, 6pm – 2am
+
+- **Season:** Fall, Winter
+
+- **Weather:** Any
+
+- **Size:** 20–41 inches
+
+- **Difficulty & Behavior:** 60 Mixed
+
+- **Base XP:** 23
+
+- **Used In:** "Fish Stew" Quest
+
+
+
+### Shad
+
+- **Base Price:** 60g (Fisher: 75g | Angler: 90g)
+
+- **Location:** Town River, Forest River
+
+- **Time:** 9am – 2am
+
+- **Season:** Spring, Summer, Fall
+
+- **Weather:** Rain
+
+- **Size:** 20–49 inches
+
+- **Difficulty & Behavior:** 45 Smooth
+
+- **Base XP:** 18
+
+- **Used In:** River Fish Bundle, Quality Fish Bundle
+
+
+
+### Lingcod
+
+- **Base Price:** 120g (Fisher: 150g | Angler: 180g)
+
+- **Location:** Town River, Forest River, Mountain Lake
+
+- **Time:** Anytime
+
+- **Season:** Winter
+
+- **Weather:** Any
+
+- **Size:** 30–51 inches
+
+- **Difficulty & Behavior:** 85 Mixed
+
+- **Base XP:** 31
+
+- **Used In:** "Catch a Lingcod" Quest
+
+
+
+### Halibut
+
+- **Base Price:** 80g (Fisher: 100g | Angler: 120g)
+
+- **Location:** Ocean
+
+- **Time:** 6am – 11am, 7pm – 2am
+
+- **Season:** Spring, Summer, Winter
+
+- **Weather:** Any
+
+- **Size:** 10–34 inches
+
+- **Difficulty & Behavior:** 50 Sinker
+
+- **Base XP:** 19
+
+- **Used In:** None
+
+
+
+### Woodskip
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Secret Woods, Forest Farm
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 11–31 inches
+
+- **Difficulty & Behavior:** 50 Mixed
+
+- **Base XP:** 19
+
+- **Used In:** Specialty Fish Bundle
+
+
+
+### Void Salmon
+
+- **Base Price:** 150g (Fisher: 187g | Angler: 225g)
+
+- **Location:** Witch's Swamp
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 24–66 inches
+
+- **Difficulty & Behavior:** 80 Mixed
+
+- **Base XP:** 29
+
+- **Used In:** The Missing Bundle
+
+
+
+### Slimejack
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Mutant Bug Lair
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 8–26 inches
+
+- **Difficulty & Behavior:** 55 Dart
+
+- **Base XP:** 21
+
+- **Used In:** None
+
+
+
+### Stingray
+
+- **Base Price:** 180g (Fisher: 225g | Angler: 270g)
+
+- **Location:** Pirate Cove (Ginger Island)
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 18–61 inches
+
+- **Difficulty & Behavior:** 80 Sinker
+
+- **Base XP:** 29
+
+- **Used In:** None
+
+
+
+### Lionfish
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Ginger Island Oceans
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 3–13 inches
+
+- **Difficulty & Behavior:** 50 Smooth
+
+- **Base XP:** 19
+
+- **Used In:** None
+
+
+
+### Blue Discus
+
+- **Base Price:** 120g (Fisher: 150g | Angler: 180g)
+
+- **Location:** Ginger Island Rivers
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 2–10 inches
+
+- **Difficulty & Behavior:** 60 Dart
+
+- **Base XP:** 23
+
+- **Used In:** None
+
+
+
+### Goby
+
+- **Base Price:** 150g (Fisher: 187g | Angler: 225g)
+
+- **Location:** Forest Waterfalls
+
+- **Time:** Anytime
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 3–13 inches
+
+- **Difficulty & Behavior:** 55 Dart
+
+- **Base XP:** 21
+
+- **Used In:** None
+
+
+
+---
+
+
+
+## Night Market Fish
+
+Caught in the submarine ride at the Night Market (Winter 15–17, 5pm – 2am), or anytime in the southwest corner of The Beach using Magic Bait. Sea Cucumber, Super Cucumber, Octopus, and Seaweed can also be caught in the submarine, along with a 0.4% chance (0.9% with Curiosity Lure) of catching a Pearl.
+
+
+
+### Midnight Squid
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Size:** 8–26 inches
+
+- **Difficulty & Behavior:** 55 Sinker
+
+- **Base XP:** 21
+
+- **Used In:** None
+
+
+
+### Spook Fish
+
+- **Base Price:** 220g (Fisher: 275g | Angler: 330g)
+
+- **Size:** 8–26 inches
+
+- **Difficulty & Behavior:** 60 Dart
+
+- **Base XP:** 23
+
+- **Used In:** None
+
+
+
+### Blobfish
+
+- **Base Price:** 500g (Fisher: 625g | Angler: 750g)
+
+- **Size:** 8–26 inches
+
+- **Difficulty & Behavior:** 75 Floater
+
+- **Base XP:** 28
+
+- **Used In:** Master Fishers Bundle
+
+
+
+---
+
+
+
+## Legendary Fish
+
+Five unique, high-difficulty fish wearing an orange crown during the mini-game. Each can only be caught once per save file (or once per player in Multiplayer), though Challenge Bait allows catching up to 3 at once. They cannot be hooked while Mr. Qi's "Extended Family" quest is active.
+
+
+
+### Crimsonfish
+
+- **Base Price:** 1500g (Fisher: 1875g | Angler: 2250g)
+
+- **Location:** East Pier on The Beach (Requires Fishing Level 5)
+
+- **Time:** Any
+
+- **Season:** Summer
+
+- **Weather:** Any
+
+- **Size:** 19–21 inches
+
+- **Difficulty & Behavior:** 95 Mixed
+
+- **Base XP:** 170
+
+
+
+### Angler
+
+- **Base Price:** 900g (Fisher: 1125g | Angler: 1350g)
+
+- **Location:** Near the waterfall north of JojaMart (Requires Fishing Level 3)
+
+- **Time:** Any
+
+- **Season:** Fall
+
+- **Weather:** Any
+
+- **Size:** 17–19 inches
+
+- **Difficulty & Behavior:** 85 Smooth
+
+- **Base XP:** 155
+
+
+
+### Legend
+
+- **Base Price:** 5000g (Fisher: 6250g | Angler: 7500g)
+
+- **Location:** The Mountain Lake near the log (Requires Fishing Level 10)
+
+- **Time:** Any
+
+- **Season:** Spring
+
+- **Weather:** Rain
+
+- **Size:** 49–51 inches
+
+- **Difficulty & Behavior:** 110 Mixed
+
+- **Base XP:** 195
+
+
+
+### Glacierfish
+
+- **Base Price:** 1000g (Fisher: 1250g | Angler: 1500g)
+
+- **Location:** South end of Arrowhead Island in Cindersap Forest (Requires Fishing Level 6)
+
+- **Time:** Any
+
+- **Season:** Winter
+
+- **Weather:** Any
+
+- **Size:** 26–28 inches
+
+- **Difficulty & Behavior:** 100 Mixed
+
+- **Base XP:** 180
+
+
+
+### Mutant Carp
+
+- **Base Price:** 1000g (Fisher: 1250g | Angler: 1500g)
+
+- **Location:** The Sewers
+
+- **Time:** Any
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 35–37 inches
+
+- **Difficulty & Behavior:** 80 Dart
+
+- **Base XP:** 145
+
+
+
+---
+
+
+
+## Legendary Fish II
+
+Available only during Mr. Qi's "Extended Family" quest. They share the same locations and difficulties as the original Legendary Fish, but lack season/weather requirements, do not wear a crown in the mini-game, can be caught multiple times, and do not have the 5x XP multiplier. They do not count toward the Master Angler achievement, but catching at least 4 unlocks all bobber styles at the Fish Shop's Bobber Machine.
+
+
+
+### Son of Crimsonfish
+
+- **Base Price:** 1500g (Fisher: 1875g | Angler: 2250g)
+
+- **Location:** East Pier on The Beach (Requires Fishing Level 5)
+
+- **Time:** Any
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 19–21 inches
+
+- **Difficulty & Behavior:** 95 Mixed
+
+- **Base XP:** 34
+
+
+
+### Ms. Angler
+
+- **Base Price:** 900g (Fisher: 1125g | Angler: 1350g)
+
+- **Location:** Near the waterfall north of JojaMart (Requires Fishing Level 3)
+
+- **Time:** Any
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 17–19 inches
+
+- **Difficulty & Behavior:** 85 Smooth
+
+- **Base XP:** 31
+
+
+
+### Legend II
+
+- **Base Price:** 5000g (Fisher: 6250g | Angler: 7500g)
+
+- **Location:** The Mountain Lake near the log (Requires Fishing Level 10)
+
+- **Time:** Any
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 49–51 inches
+
+- **Difficulty & Behavior:** 110 Mixed
+
+- **Base XP:** 39
+
+
+
+### Glacierfish Jr.
+
+- **Base Price:** 1000g (Fisher: 1250g | Angler: 1500g)
+
+- **Location:** South end of Arrowhead Island in Cindersap Forest (Requires Fishing Level 6)
+
+- **Time:** Any
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 26–28 inches
+
+- **Difficulty & Behavior:** 100 Mixed
+
+- **Base XP:** 36
+
+
+
+### Radioactive Carp
+
+- **Base Price:** 1000g (Fisher: 1250g | Angler: 1500g)
+
+- **Location:** The Sewers
+
+- **Time:** Any
+
+- **Season:** All Seasons
+
+- **Weather:** Any
+
+- **Size:** 35–37 inches
+
+- **Difficulty & Behavior:** 80 Dart
+
+- **Base XP:** 29
+
+
+
+---
+
+
+
+## Crab Pot Fish
+
+Fish caught in Crab Pots give 5 fishing XP and are normal quality (or silver quality if using Deluxe Bait). Beach-foraged shellfish (Clam, Cockle, Mussel, Oyster) can be higher qualities via the Botanist profession, and Crabs can drop from Rock Crabs (15%) and Lava Crabs (25%). Foraged/monster-dropped items do not count toward the Fish Collection unless caught in a Crab Pot (or via fishing pole on the Beach Farm). All Crab Pot fish can be used in the Crab Pot Bundle, smoked in a Fish Smoker, or cooked into Sashimi.
+
+
+
+*Note: Non-Mariner trap chances include a 20% chance of junk, followed by sequential rolls. Mariner profession eliminates junk and gives equal probability.*
+
+
+
+### Clam
+
+- **Base Price:** 50g (Fisher: 62g | Angler: 75g)
+
+- **Location:** Ocean (also Beach foraging)
+
+- **Trap Chance:** Non-Mariner: 9% | Mariner: 14%
+
+- **Size:** 1–5 inches
+
+- **Used In:** Chowder
+
+
+
+### Lobster
+
+- **Base Price:** 120g (Fisher: 150g | Angler: 180g)
+
+- **Location:** Ocean
+
+- **Trap Chance:** Non-Mariner: 4% | Mariner: 14%
+
+- **Size:** 2–20 inches
+
+- **Used In:** Lobster Bisque, "Wanted Lobster" Quest, Elliott (Loved Gift)
+
+
+
+### Crayfish
+
+- **Base Price:** 75g (Fisher: 93g | Angler: 112g)
+
+- **Location:** Freshwater
+
+- **Trap Chance:** Non-Mariner: 21% | Mariner: 33%
+
+- **Size:** 1–8 inches
+
+- **Used In:** Fish Stew
+
+
+
+### Crab
+
+- **Base Price:** 100g (Fisher: 125g | Angler: 150g)
+
+- **Location:** Ocean (also Rock/Lava Crab drops)
+
+- **Trap Chance:** Non-Mariner: 8% | Mariner: 14%
+
+- **Size:** 1–20 inches
+
+- **Used In:** Crab Cakes
+
+
+
+### Cockle
+
+- **Base Price:** 50g (Fisher: 62g | Angler: 75g)
+
+- **Location:** Ocean (also Beach foraging)
+
+- **Trap Chance:** Non-Mariner: 12% | Mariner: 14%
+
+- **Size:** 1–5 inches
+
+- **Used In:** None
+
+
+
+### Mussel
+
+- **Base Price:** 30g (Fisher: 37g | Angler: 45g)
+
+- **Location:** Ocean (also Beach foraging)
+
+- **Trap Chance:** Non-Mariner: 10% | Mariner: 14%
+
+- **Size:** 1–5 inches
+
+- **Used In:** Fish Stew
+
+
+
+### Shrimp
+
+- **Base Price:** 60g (Fisher: 75g | Angler: 90g)
+
+- **Location:** Ocean
+
+- **Trap Chance:** Non-Mariner: 10% | Mariner: 14%
+
+- **Size:** 1–3 inches
+
+- **Used In:** Tom Kha Soup, Shrimp Cocktail
+
+
+
+### Snail
+
+- **Base Price:** 65g (Fisher: 81g | Angler: 97g)
+
+- **Location:** Freshwater
+
+- **Trap Chance:** Non-Mariner: 20% | Mariner: 33%
+
+- **Size:** 1–5 inches
+
+- **Used In:** Escargot, Vincent (Loved Gift)
+
+
+
+### Periwinkle
+
+- **Base Price:** 20g (Fisher: 25g | Angler: 30g)
+
+- **Location:** Freshwater
+
+- **Trap Chance:** Non-Mariner: 21% | Mariner: 33%
+
+- **Size:** 1–3 inches
+
+- **Used In:** Strange Bun, Fish Stew
+
+
+
+### Oyster
+
+- **Base Price:** 40g (Fisher: 50g | Angler: 60g)
+
+- **Location:** Ocean (also Beach foraging)
+
+- **Trap Chance:** Non-Mariner: 10% | Mariner: 14%
+
+- **Size:** 1–5 inches
+
+- **Used In:** None
+
+
+
+---
+
+
+
+## Other Catchables
+
+Non-junk items reeled in immediately without triggering the mini-game. Each grants 3 fishing XP, is always standard quality, and counts toward the Fish Collection and fishing achievements. However, they cannot be sold to Willy, do not benefit from Fisher/Angler price bonuses, cannot be used as generic "Any Fish" in recipes, and cannot be placed in a Bait Maker, Fish Smoker, or Fish Pond.
+
+
+
+### Seaweed
+
+- **Base Price:** 20g
+
+- **Location:** Ocean (Fishing), Beach (Foraging)
+
+- **Used In:** Maki Roll, Fish Pond
+
+
+
+### Green Algae
+
+- **Base Price:** 15g
+
+- **Location:** Everywhere except the Standard Farm Pond and Ocean
+
+- **Used In:** Algae Soup, Trout Soup, Fish Pond
+
+
+
+### White Algae
+
+- **Base Price:** 25g
+
+- **Location:** Mines, Sewers, Mutant Bug Lair, Witch's Swamp
+
+- **Used In:** Pale Broth
+
+
+
+### Sea Jelly
+
+- **Base Price:** 200g
+
+- **Location:** Saltwater locations
+
+- **Used In:** Fish Smoker (crafting)
+
+
+
+### River Jelly
+
+- **Base Price:** 125g
+
+- **Location:** Freshwater locations
+
+- **Used In:** Fish Smoker (crafting)
+
+
+
+### Cave Jelly
+
+- **Base Price:** 180g
+
+- **Location:** Mines (Floors 20, 60, and 100)
+
+- **Used In:** Fish Smoker (crafting)
+
+
+
+---
+
+
+
+## General Fish Recipes & Profitability
+
+
+
+### Universal Fish Recipes
+
+All fish (excluding Other Catchables) can be used in:
+
+- **Maki Roll**
+
+- **Quality Fertilizer**
+
+- **Sashimi** (Sells for 75g)
+
+
+
+### When to Turn Fish into Sashimi (Profit Guide)
+
+*Note: Smoking any fish in a Fish Smoker doubles its sell value (x2), which is generally more profitable than Sashimi. Fish worth 75g or more at base price (e.g., Crab, Crayfish, Lobster, Legendary Fish) are omitted as they never profit from Sashimi.*
+
+
+
+- **Anchovy:** No Prof: Always | Fisher: Regular, Silver, Gold | Angler: Regular, Silver, Gold
+
+- **Bream:** No Prof: Regular, Silver, Gold | Fisher: Regular, Silver | Angler: Regular
+
+- **Carp:** No Prof: Always | Fisher: Regular, Silver, Gold | Angler: Regular, Silver, Gold
+
+- **Chub:** No Prof: Regular, Silver | Fisher: Regular | Angler: Never
+
+- **Clam:** No Prof: Regular, Silver | Fisher: Regular | Angler: Never
+
+- **Cockle:** No Prof: Regular, Silver | Fisher: Regular | Angler: Never
+
+- **Ghostfish:** No Prof: Regular, Silver, Gold | Fisher: Regular, Silver | Angler: Regular
+
+- **Herring:** No Prof: Always | Fisher: Regular, Silver, Gold | Angler: Regular, Silver, Gold
+
+- **Mussel:** No Prof: Always | Fisher: Regular, Silver, Gold | Angler: Regular, Silver, Gold
+
+- **Oyster:** No Prof: Regular, Silver, Gold | Fisher: Regular, Silver | Angler: Regular
+
+- **Perch:** No Prof: Regular, Silver | Fisher: Regular | Angler: Never
+
+- **Periwinkle:** No Prof: Always | Fisher: Always | Angler: Always
+
+- **Rainbow Trout:** No Prof: Regular (Note: Trout Soup (+1 Fishing) may be better) | Fisher: Never | Angler: Never
+
+- **Red Snapper:** No Prof: Regular, Silver | Fisher: Regular | Angler: Never
+
+- **Sardine:** No Prof: Regular, Silver, Gold | Fisher: Regular, Silver | Angler: Regular (Note: Dish O' The Sea (+3 Fishing) may be better)
+
+- **Shad:** No Prof: Regular | Fisher: Never | Angler: Never
+
+- **Shrimp:** No Prof: Regular | Fisher: Never | Angler: Never
+
+- **Smallmouth Bass:** No Prof: Regular, Silver | Fisher: Regular | Angler: Never
+
+- **Snail:** No Prof: Regular | Fisher: Never | Angler: Never
+
+- **Sunfish:** No Prof: Always | Fisher: Regular, Silver, Gold | Angler: Regular, Silver, Gold
+
+
+
+---
+
+
+
+## Version History
+
+- **1.1:** Added Slimejack and Void Salmon.
+
+- **1.4:** Added ability to catch iridium quality fish with perfect catches. Added Flounder and Midnight Carp. Legend restricted to once per save file. Snails became a loved gift for Vincent.
+
+- **1.5:** Added Lionfish, Stingray, Blue Discus, and all Legendary Fish II.
+
+- **1.6:** Clam is now considered a fish and is no longer used to craft Speed-Gro. Added Goby, Sea Jelly, River Jelly, and Cave Jelly. Deluxe Bait on Crab Pots yields silver quality fish. Added Sonar Bobber. Legendary Fish removed from first-catch tutorial pool.

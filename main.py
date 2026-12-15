@@ -15,7 +15,7 @@ def show_loading(stop):
 
 def main():
     print("Loading ")
-    chunks = load_and_split_docs("data/shinchan.txt")
+    chunks = load_and_split_docs("data/stardew.txt")
 
     print("Creating vector store...")
     vector_db = create_vector_store(chunks)

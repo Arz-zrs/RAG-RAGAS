@@ -1,0 +1,42 @@
+[
+  {
+    "question": "How do you achieve a Perfect Catch in the fishing mini-game, and what are its rewards?",
+    "ground_truth": "A Perfect Catch is achieved by keeping the fish inside the green bar for the entire duration of the mini-game (or only leaving it to catch a treasure chest while using a Treasure Hunter tackle). It upgrades silver-quality fish to gold and gold-quality fish to iridium, and multiplies fishing XP by 2.4."
+  },
+  {
+    "question": "How many legendary fish are there and what visual cue identifies them during the mini-game?",
+    "ground_truth": "There are five unique, high-difficulty legendary fish. During the mini-game they wear an orange crown, so hooked legendary fish are identified even without a Sonar Bobber tackle."
+  },
+  {
+    "question": "When and where can the Crimsonfish be caught?",
+    "ground_truth": "The Crimsonfish is caught at the East Pier on The Beach, requires Fishing Level 5, appears in Summer, at any time and in any weather. Its difficulty is 95 with Mixed behavior and its base price is 1500g."
+  },
+  {
+    "question": "Where does the Legend fish live and what fishing level is required?",
+    "ground_truth": "The Legend is found in The Mountain Lake near the log and requires Fishing Level 10. It appears in Spring, in any time and weather, with a base price of 5000g."
+  },
+  {
+    "question": "What happens to the catch meter during the first-time fishing tutorial?",
+    "ground_truth": "The first time a player hooks a fish, a tutorial triggers and the catch meter will not decrease during the tutorial (unless using Challenge Bait), making it impossible to lose the fish unless canceled. Hooking a fish outside the tutorial pool defaults to a Sunfish."
+  },
+  {
+    "question": "Name the five fish movement patterns in the fishing mini-game.",
+    "ground_truth": "The five movement patterns are Mixed (basic), Smooth (steady), Sinker (faster downward acceleration), Floater (faster upward acceleration), and Dart (erratic up-and-down movement with a [2 x difficulty]% higher amplitude)."
+  },
+  {
+    "question": "What does Magic Bait do when fishing?",
+    "ground_truth": "Magic Bait allows all fish to be caught regardless of weather, time, or season."
+  },
+  {
+    "question": "At which fishing level is the Recycling Machine unlocked and why is trash relevant?",
+    "ground_truth": "The Recycling Machine is unlocked at Fishing level 4. Fishing in areas with lower success rates yields higher amounts of trash, which can be converted into useful items using the Recycling Machine."
+  },
+  {
+    "question": "How does smoking fish in a Fish Smoker affect its sell value?",
+    "ground_truth": "Smoking any fish in a Fish Smoker doubles its sell value (x2), which is generally more profitable than Sashimi. Fish worth 75g or more at base price never profit from Sashimi."
+  },
+  {
+    "question": "What is special about Legendary Fish II compared to the original Legendary Fish?",
+    "ground_truth": "Legendary Fish II are available only during Mr. Qi's Extended Family quest. They share the same locations and difficulties as the originals but lack season/weather requirements, do not wear a crown in the mini-game, can be caught multiple times, and do not have the 5x XP multiplier. They do not count toward the Master Angler achievement, but catching at least 4 unlocks all bobber styles at the Fish Shop's Bobber Machine."
+  }
+]

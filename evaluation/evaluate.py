@@ -95,6 +95,12 @@ def main():
     )
 
     RESULTS.parent.mkdir(parents=True, exist_ok=True)
+    df = result.to_pandas()
+    df.to_csv(RESULTS.with_suffix(".csv"), index=False)
+    metric_names = [m.name for m in metrics if m.name in df.columns]
+    aggregate = {m: float(df[m].mean()) for m in metric_names}
+
+    RESULTS.parent.mkdir(parents=True, exist_ok=True)
     payload = {
         "config": {
             "base_url": OPENAI_BASE_URL,
@@ -106,8 +112,9 @@ def main():
             "chunk_size": 500,
             "chunk_overlap": 50,
         },
-        "aggregate": {k: float(v) for k, v in result.items()},
+        "aggregate": aggregate,
         "per_sample": samples,
+        "per_sample_scores": df[metric_names].to_dict(orient="records"),
     }
     RESULTS.write_text(json.dumps(payload, indent=2, ensure_ascii=False))
 
@@ -123,6 +130,9 @@ def main():
     }
     for key, label in labels.items():
         score = payload["aggregate"].get(key)
+        if score is None or score != score:  # None or NaN
+            score = 0.0
+        bar = "#" * int(score * 30)
         bar = "#" * int((score or 0) * 30)
         print(f" {label:<30} {score:.4f}  |{bar}")
     print("=" * 52)

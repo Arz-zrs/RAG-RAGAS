@@ -14,6 +14,8 @@ Output  : evaluation/results/results.json + tabel skor di terminal.
 
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from datasets import Dataset
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
@@ -34,7 +36,7 @@ from app.rag_chain import create_rag_chain
 from app.vector_store import create_vector_store
 
 ROOT = Path(__file__).resolve().parents[1]
-TESTSET = ROOT / "evaluation" / "testset.jsonl"
+TESTSET = ROOT / "evaluation" / "testset.json"
 RESULTS = ROOT / "evaluation" / "results" / "results.json"
 
 
@@ -45,7 +47,7 @@ def build_samples():
     vector_db = create_vector_store(chunks)
     rag = create_rag_chain(vector_db)
 
-    questions = [json.loads(l) for l in TESTSET.read_text().splitlines() if l.strip()]
+    questions = json.loads(TESTSET.read_text(encoding="utf-8-sig"))
     print(f"[2/3] Menjalankan {len(questions)} query pada RAG chain ...")
 
     samples = []
